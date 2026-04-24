@@ -1,0 +1,40 @@
+<section class="contact">
+  <h2>Contáctanos</h2>
+
+  <form (ngSubmit)="enviarFormulario()" #form="ngForm">
+
+    <input 
+      type="text" 
+      placeholder="Nombre"
+      [(ngModel)]="user.nombre"
+      name="nombre"
+      required
+    >
+
+    <input 
+      type="email" 
+      placeholder="Correo electrónico"
+      [(ngModel)]="user.email"
+      name="email"
+      required
+    >
+
+    <input 
+      type="text" 
+      placeholder="Asunto"
+      [(ngModel)]="user.asunto"
+      name="asunto"
+      required
+    >
+
+    <textarea 
+      placeholder="Mensaje"
+      [(ngModel)]="user.mensaje"
+      name="mensaje"
+      required
+    ></textarea>
+
+    <button type="submit">Enviar</button>
+
+  </form>
+</section>
